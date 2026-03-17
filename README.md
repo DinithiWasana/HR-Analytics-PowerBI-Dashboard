@@ -50,4 +50,19 @@ Some insights identified from the analysis include:
 4. HR Analytics
 
 ## Dashboard Preview
-![HR-Analytics-PowerBI-Dashboard](HR Analytics Dashboard.jpg)
+![HR Analytics Dashboard](https://github.com/user-attachments/assets/e65b3a60-6a5c-42ff-8285-25f09a10eb0c)
+
+## Skills Demonstrated
+This project demonstrates several data analytics skills:
+
+1. Data cleaning and preparation
+2. KPI design and business metric calculation
+3. Interactive dashboard development
+4. Data storytelling and insight generation
+5. Business-focused data visualization
+
+## Dataset Source
+https://www.kaggle.com/datasets/rishikeshkonapure/hr-analytics-prediction
+
+## Author
+Dinithi
